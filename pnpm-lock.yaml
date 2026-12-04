@@ -24,8 +24,8 @@ devDependencies:
     specifier: 8.48.0
     version: 8.48.0
   eslint-config-prettier:
-    specifier: 8.10.0
-    version: 8.10.0(eslint@8.48.0)
+    specifier: 10.1.9
+    version: 10.1.9(eslint@8.48.0)
   husky:
     specifier: 8.0.3
     version: 8.0.3
@@ -1458,8 +1458,8 @@ packages:
     engines: {node: '>=10'}
     dev: true
 
-  /eslint-config-prettier@8.10.0(eslint@8.48.0):
-    resolution: {integrity: sha512-SM8AMJdeQqRYT9O9zguiruQZaN7+z+E4eAP9oiLNGKMtomwaB1E9dcgUD6ZAn/eQAb52USbvezbiljfZUhbJcg==}
+  /eslint-config-prettier@10.1.9(eslint@8.48.0):
+    resolution: {integrity: sha512-JnOR0K4u67CWOiSS3vaduGlLUWS32lGiyglMIV6AyvK9DBRpS+QhR2ESKaUe2eWGRsdVmrxy77yaOk2hzDa4Bg==}
     hasBin: true
     peerDependencies:
       eslint: '>=7.0.0'
